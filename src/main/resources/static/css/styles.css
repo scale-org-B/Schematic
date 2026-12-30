@@ -1,0 +1,54 @@
+.branded-background {
+    background-color: #ebf8eb;
+}
+
+.branded-text, .branded-link {
+    color: #37b73b;
+}
+
+.branded-link:hover, .branded-link:focus, .branded-link:active {
+    color: #2e9e2e;
+}
+
+h1.app-title {
+    font-size: 1.625em;
+}
+
+.page-content {
+    padding-top: 4rem!important;
+    padding-bottom: 4rem!important;
+}
+
+#tables {
+    overflow-x: scroll;
+}
+
+.show-table-icon, .hide-table-icon {
+    display: none;
+}
+
+button.collapsed .show-table-icon {
+    display: inline-block;
+}
+
+button:not(.collapsed) .hide-table-icon {
+    display: inline-block;
+}
+
+.fade-in {
+    opacity: 1;
+    animation-name: fadeInOpacity;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-in;
+    animation-duration: 0.5s;
+}
+
+@keyframes fadeInOpacity {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
